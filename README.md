@@ -5,6 +5,3 @@ project for Agile demo
 Student1
 Srudent2
 Student3
-## Tools Used
-Github
-
